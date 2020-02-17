@@ -1,6 +1,15 @@
 # Topic Assignments
 
 ## RATS
+
+### Topics
+1. add features to charra (CBOR, CoAP, CDDL): block-wise transfer
+2. platform-measurement extensions in TPPM
+3. newbie: hands-on gather experiences with M2M showcase
+4. replace TinyCBOR with QCBOR, and t_cose resp.
+5. newbie: migration from IAT to EAT
+
+### Participants
 * ...
 
 ## SUIT
