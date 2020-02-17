@@ -31,4 +31,17 @@
 * ...
 
 ## TEEP
+
+### Topics
+
+1. implementing the TEEP protocol
+2. newbie: CBOR lib porting to TEE
+3. newbie: COSE lib porting to TEE
+4. interop between TEEP dev and TAM
+5. integration of SUIT into TEEP
+6. integration of RATS into TEEP
+7. implementing TEEP protocol on Cortex-M
+
+
+### Participants
 * ...
