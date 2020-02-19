@@ -15,7 +15,7 @@
 ## SUIT
 
 ### Topics
-1. update SUIT implementation in RIOT to reflect new draft version
+1. [update SUIT implementation in RIOT to reflect new draft version](https://github.com/siot-hackathon/siot-hackathon.github.io/wiki/Update-SUIT-implementation-in-RIOT)
 2. newbie task: replicate RIOT existing example and give feedback
 3. improve RIOT bootloader to support SUIT manifest verification in the bootloader + collection of hash/claims
 4. interop test with MCUboot and RIOT
