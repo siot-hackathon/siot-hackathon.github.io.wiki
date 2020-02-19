@@ -23,7 +23,7 @@
 6. [[integrating SUIT manifest parser into MCUboot|SUIT and MCUboot]]
 7. implementation of multi-component update
 8. SUIT generator implemented in Yocto ...
-9. SUIT manifest parser running on Optee
+9. [[SUIT parser running on OP‐TEE]]
 10. [[SUIT - Integrate t_cose to RIOT-OS]]
 
 ### Participants
