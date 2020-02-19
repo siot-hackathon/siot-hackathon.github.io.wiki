@@ -1,4 +1,4 @@
-In this hackathon, I tried to implement my SUIT manifest parser on OP-TEE.
+In this hackathon, I tried to implement my SUIT manifest parser on [OP-TEE](https://github.com/OP-TEE).
 
 1. I checked an interoperability that my SUIT parser can parse latest [manifest generator](https://github.com/ARMmbed/suit-manifest-generator)'s manifest files on Ubuntu.
 
