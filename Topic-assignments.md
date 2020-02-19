@@ -20,7 +20,7 @@
 3. improve RIOT bootloader to support SUIT manifest verification in the bootloader + collection of hash/claims
 4. interop test with MCUboot and RIOT
 5. Hash-based signature support
-6. integrating SUIT manifest parser into MCUboot
+6. [[integrating SUIT manifest parser into MCUboot|SUIT and MCUboot]]
 7. implementation of multi-component update
 8. SUIT generator implemented in Yocto ...
 9. SUIT manifest parser running on Optee
