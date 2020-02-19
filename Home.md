@@ -4,6 +4,7 @@ Welcome to the siot-hackathon.github.io wiki!
 * [[SUIT and MCUboot]]
 * [[SUIT - Integrate t_cose to RIOT-OS]]
 * [[SUIT parser running on OP‐TEE]]
+* [[Update SUIT implementation in RIOT]]
 
 ## TEEP
 
